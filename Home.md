@@ -2,4 +2,4 @@ Bem vindo ao webExame Wiki, aqui você entenderá como o projeto foi construído
 
 Links:
 
-- [Instalação e execução](https://github.com/heartcombo/devise#getting-started)
+- [Instalação e execução](https://github.com/DaniloRibeiro07/webExame/wiki/Instala%C3%A7%C3%A3o-e-Execu%C3%A7%C3%A3o)
