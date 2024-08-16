@@ -1,4 +1,4 @@
-Bem vindo ao webExame Wiki, aqui você entenderá como o projeto foi construído e como será desenvolvido.
+Bem vindo ao webExame Wiki, aqui você entenderá como o projeto foi construído e como está sendo desenvolvido.
 
 Links:
 
