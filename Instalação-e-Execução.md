@@ -1,5 +1,3 @@
-# Instalação e execução
-
 - Clone o projeto (necessário possuir o git instalado na máquina)
 
 ```sh
